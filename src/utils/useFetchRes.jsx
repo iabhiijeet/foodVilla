@@ -1,10 +1,2 @@
-import React from 'react'
-
-function useFetchRes() {
-  return (
-    
-    <div>useFetchRes</div>
-  )
-}
-
-export default useFetchRes
+// Legacy placeholder removed. Restaurant data fetching lives in useRestaurant.jsx.
+export { default } from './useRestaurant.jsx';
