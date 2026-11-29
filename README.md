@@ -2,7 +2,7 @@
 
 A fast, responsive food-discovery and ordering interface built with **React 19**, **Vite**, and **Tailwind CSS v4**. It pulls live restaurant and menu data from Swiggy, manages a persistent cart with React Context, and ships with polished loading, empty, offline, and error states.
 
-🔗 **Live demo:** https://food-villa-green.vercel.app/
+🔗 **Live demo:** https://foodvilla1.vercel.app/
 
 ---
 
